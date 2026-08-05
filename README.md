@@ -1,102 +1,390 @@
-<h1 align="center">Hi, I'm Aaditya Mishra 👋</h1>
-<p align="center">Student Developer · AI & Full-Stack Engineer · Rajasthan, India</p>
+<div align="center">
+
+# <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=36&duration=2500&pause=1000&color=4F8CFF&center=true&vCenter=true&width=650&lines=Aaditya+Mishra;AI%2FML+Engineer;Building+AI+Systems+that+Matter" />
 
 <p align="center">
-  <a href="https://linkedin.com/in/aaditya-mishra-5856a0333">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:justphase11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
+<img src="https://img.shields.io/badge/AI%2FML-Engineer-4F8CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open%20Source-Builder-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=justphase&label=Profile%20Views&color=4F8CFF&style=flat"/>
+<img src="https://img.shields.io/github/followers/justphase?label=Followers&style=flat&color=4F8CFF"/>
 </p>
 
 ---
 
-### About
+### Building production-grade AI systems, developer tools, secure automation and healthcare intelligence.
 
-I build AI-powered, full-stack products — from an autonomous security-review agent for GitHub pull requests to a pharmacogenomic risk analyzer built on CPIC guidelines. My core stack is **FastAPI + React/Next.js + Google Gemini**, and I gravitate toward applying LLMs in domains where correctness actually matters — security, healthcare, and education.
+</div>
 
-- 🔭 Building AI agents that plug into real developer and security workflows
-- 🧬 Exploring responsible AI applications in healthcare and ed-tech
-- 🛠️ Shipped a published npm / n8n community node used in real workflows
-- 📍 Based in Rajasthan, India
+<br>
 
----
+# 👋 About Me
 
-### Featured Project
+```yaml
+Name: Aaditya Mishra
 
-**[AI Security Engineer](https://github.com/justphase/AI-Security-Engineer)**
-An AI-first, autonomous AppSec teammate that reviews GitHub pull requests, prioritizes risk, explains findings in plain language, and proposes secure patches — before code reaches production.
+Role:
+  AI / ML Engineer
 
-**Pipeline:** GitHub Webhook → Repository Agent → Static Security Tools (Semgrep, Bandit, Gitleaks, Trivy) → AI Reasoning Agent → Patch Generator → Verification Agent → PR Review
+Location:
+  Rajasthan, India
 
-- Security-first design: ephemeral source cloning, short-lived least-privilege GitHub App tokens, prompt-injection-safe scanning of untrusted code
-- Full backend test suite, contributing guide, and documented architecture
-- Built with a two-person team for the Summer School 2026 Hackathon
+Education:
+  B.Tech Computer Science (AI)
 
-`FastAPI` `PostgreSQL / Supabase` `Next.js` `TailwindCSS` `shadcn/ui` `GitHub OAuth & App` `Gemini`
+Focus:
+  - AI Systems
+  - Healthcare AI
+  - AI Security
+  - Multi-Agent Workflows
+  - Developer Tooling
 
----
+Currently Learning:
+  - PyTorch
+  - Advanced FastAPI
+  - LLM Evaluation
+  - AI Infrastructure
 
-### Other Projects
+Mission:
+  Build AI products people actually use.
+```
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[RIFT-26-DIVINE — PGx AI Analyzer](https://github.com/justphase/RIFT-26-DIVINE)** | AI-powered pharmacogenomic analysis based on CPIC guidelines — parses VCF files and predicts personalized drug-response risk across 6 critical genes. Deployed live. | React, FastAPI, Gemini |
-| **[Socratica — Emotion Detector Skill Wallet](https://github.com/justphase/Emotion-detector-skill-wallet)** | Emotion-aware learning companion comparing RoBERTa vs. BiLSTM for real-time emotion detection, paired with Gemini-generated personalized study plans. | FastAPI, PyTorch, Gemini, Chart.js |
-| **[n8n-nodes-promptforge-ai](https://github.com/justphase/n8n-nodes-promptforge-ai)** | Published n8n community node (live on npm) that turns a handful of inputs into structured, optimized prompts for ChatGPT, Claude, Gemini, and Grok. | TypeScript, n8n |
-| **[LinkedBoost-AI](https://github.com/justphase/LinkedBoost-AI)** | n8n + GPT-4o workflow that turns one topic into a full LinkedIn content package — hook, post, CTA, hashtags, image prompt — delivered via Telegram in under 30 seconds. | n8n, OpenAI, Telegram Bot API |
-| **[NOVEXA](https://github.com/justphase/NOVEXA)** | AI-assisted civic verification app combining image analysis, GPS geo-verification, and a qualification/scoring system. | React, Flask, Gemini |
+<div align="center">
 
----
+<img src="https://img.shields.io/badge/🟢_Open_to-Internships_%26_Full--Time_Roles-2ea44f?style=for-the-badge"/>
 
-### Tech Stack
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Backend**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**AI / ML**
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
-**Database & Infra**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Security tooling used across projects:** Semgrep · Bandit · Gitleaks · Trivy
+</div>
 
 ---
 
-### GitHub Stats
+# 🚀 Current Focus
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=justphase&show_icons=true&hide_border=true&theme=default" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=justphase&layout=compact&hide_border=true&theme=default" height="165" />
+<table>
+<tr>
+
+<td width="50%">
+
+## 🔒 AI Security
+
+Building autonomous AppSec systems that review pull requests, detect vulnerabilities and generate secure fixes.
+
+</td>
+
+<td width="50%">
+
+## 🤖 Agentic AI
+
+Designing multi-agent workflows using Gemini, OpenAI and n8n.
+
+</td>
+
+</tr>
+<tr>
+
+<td>
+
+## 🧬 Healthcare AI
+
+Working on pharmacogenomics and personalized medicine applications.
+
+</td>
+
+<td>
+
+## ⚡ Developer Tools
+
+Creating automation tools and open-source utilities for developers.
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# <img src="https://img.icons8.com/fluency/48/source-code.png" width="28"/> Featured Projects
+
+<table>
+
+<tr>
+
+<td width="50%">
+
+### 🔒 AI Security Engineer
+
+AI-powered AppSec platform that reviews Pull Requests, detects vulnerabilities and generates secure patches using LLM reasoning.
+
+**Highlights**
+
+- Secure PR Reviews
+- Gemini Reasoning
+- Semgrep + Bandit
+- GitHub Integration
+- FastAPI Backend
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Semgrep-SAST-5E6AD2?style=flat-square"/>
 </p>
 
+<a href="https://github.com/justphase/AI-Security-Engineer">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+<td width="50%">
+
+### 🧬 PGx AI Analyzer
+
+Clinical decision-support platform that analyzes genomic variants and predicts adverse drug reactions using CPIC guidelines.
+
+**Highlights**
+
+- VCF Parsing
+- rsID Extraction
+- Drug Risk Prediction
+- Personalized Medicine
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square"/>
+</p>
+
+<a href="https://github.com/justphase/RIFT-26-DIVINE">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+### ⚡ PromptForge AI
+
+Published custom n8n node that transforms high-level ideas into structured prompts for modern LLMs.
+
+**Highlights**
+
+- Published on npm
+- Open Source
+- TypeScript
+- n8n Node
+
+<p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square"/>
+<img src="https://img.shields.io/badge/npm-Package-CB3837?style=flat-square"/>
+</p>
+
+<a href="https://github.com/justphase/n8n-nodes-promptforge-ai">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+<td>
+
+### 🌍 NOVEXA
+
+AI-powered civic issue reporting platform combining computer vision, GIS and citizen verification.
+
+**Highlights**
+
+- Object Detection
+- GIS Mapping
+- AI Classification
+- Citizen Trust Score
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square"/>
+</p>
+
+<a href="https://github.com/justphase/NOVEXA">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+### 🧠 Socratica
+
+Emotion-aware learning companion that detects a learner's emotional state in real time and adapts tutoring style using RoBERTa, BiLSTM and Google Gemini.
+
+**Highlights**
+
+- Real-Time Emotion Detection
+- RoBERTa vs BiLSTM Comparison
+- Gemini-Powered Tutoring
+- Emotion Analytics Dashboard
+- Session History Logging
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-AI-4285F4?style=flat-square"/>
+</p>
+
+<a href="https://github.com/justphase/Emotion-detector-skill-wallet">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+<td width="50%">
+
+### 💼 LinkedBoost AI
+
+AI-powered n8n workflow that turns a single input into a complete LinkedIn content package — hook, post, CTA, hashtags and an AI-generated image, delivered via Telegram in under 30 seconds.
+
+**Highlights**
+
+- One Input, 4 Outputs
+- Telegram Bot Delivery
+- AI Image + Visual Score
+- Free & Open Source
+- Ready-to-Import Workflow
+
+<p>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI-API-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/Telegram-Bot-26A5E4?style=flat-square"/>
+</p>
+
+<a href="https://github.com/justphase/LinkedBoost-AI">
+<img src="https://img.shields.io/badge/View_Project-black?style=for-the-badge"/>
+</a>
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=justphase&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=justphase&layout=compact&theme=transparent&hide_border=true"/>
+
+</div>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=justphase&theme=transparent&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=justphase&theme=flat&no-frame=true&row=1&column=6&margin-w=10"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=justphase&theme=github-compact&hide_border=true"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Graph
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=justphase&hide_border=true&theme=default" />
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
 
+# 🌐 Coding Profiles
+
 <p align="center">
-  <a href="https://linkedin.com/in/aaditya-mishra-5856a0333">LinkedIn</a> ·
-  <a href="mailto:aadityamishra4000@gmail.com">Email</a>
+
+<a href="https://github.com/justphase">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/aaditya-mishra-5856a0333">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:aadityamishra4000@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://x.com/AadityaMishra25">
+<img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x"/>
+</a>
+
 </p>
+
+---
+
+# ⚙️ Tech Stack
+
+## Languages
+
+<p><img src="https://skillicons.dev/icons?i=python,typescript,javascript,sql"/></p>
+
+## Frontend
+
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite"/></p>
+
+## Backend
+
+<p><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs"/></p>
+
+## AI / ML
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch"/>
+<img src="https://img.shields.io/badge/Google-Gemini-4285F4?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI-API-412991?style=flat-square"/>
+</p>
+
+## Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,docker,git,github"/>
+<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat-square"/>
+</p>
+
+---
+
+# 📌 Engineering Philosophy
+
+> I enjoy building AI systems that solve practical problems.
+>
+> My work focuses on secure software, automation, healthcare AI and developer experience rather than building demo projects.
+
+---
+
+<div align="center">
+
+### ⚡ "Build useful software. Keep shipping."
+
+</div>
