@@ -1,6 +1,11 @@
 <div align="center">
 
 # <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=36&duration=2500&pause=1000&color=4F8CFF&center=true&vCenter=true&width=650&lines=Aaditya+Mishra" />
+<p align="center">
+  <a href="https://aadityamishra.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-0A66C2?style=for-the-badge" />
+  </a>
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/AI%2FML-Engineer-4F8CFF?style=for-the-badge"/>
